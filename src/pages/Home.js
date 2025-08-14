@@ -1,5 +1,5 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React from "react";
+import { Link } from "react-router-dom";
 
 const Home = () => {
   return (
@@ -9,11 +9,21 @@ const Home = () => {
 
       <div style={styles.buttons}>
         <Link to="/email" style={styles.link}>
-          <button style={styles.button}>Email Automation</button>
+          <button
+            style={styles.button}
+            aria-label="Go to Email Automation module"
+          >
+            Email Automation
+          </button>
         </Link>
 
         <Link to="/pods" style={styles.link}>
-          <button style={styles.button}>Live Pods Booking</button>
+          <button
+            style={styles.button}
+            aria-label="Go to Live Pods Booking module"
+          >
+            Live Pods Booking
+          </button>
         </Link>
       </div>
     </div>
@@ -22,34 +32,34 @@ const Home = () => {
 
 const styles = {
   container: {
-    textAlign: 'center',
-    marginTop: '100px',
+    textAlign: "center",
+    marginTop: "100px",
   },
   heading: {
-    fontSize: '2.5rem',
-    marginBottom: '10px',
+    fontSize: "2.5rem",
+    marginBottom: "10px",
   },
   subheading: {
-    fontSize: '1.2rem',
-    marginBottom: '40px',
+    fontSize: "1.2rem",
+    marginBottom: "40px",
   },
   buttons: {
-    display: 'flex',
-    justifyContent: 'center',
-    gap: '20px',
-    flexWrap: 'wrap',
+    display: "flex",
+    justifyContent: "center",
+    gap: "20px",
+    flexWrap: "wrap",
   },
   link: {
-    textDecoration: 'none',
+    textDecoration: "none",
   },
   button: {
-    padding: '12px 24px',
-    fontSize: '16px',
-    borderRadius: '8px',
-    backgroundColor: '#007bff',
-    color: 'white',
-    border: 'none',
-    cursor: 'pointer',
+    padding: "12px 24px",
+    fontSize: "16px",
+    borderRadius: "8px",
+    backgroundColor: "#007bff",
+    color: "white",
+    border: "none",
+    cursor: "pointer",
   },
 };
 
